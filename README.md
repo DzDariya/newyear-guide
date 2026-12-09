@@ -15,6 +15,10 @@
 [![GitHub](https://img.shields.io/badge/📦_Исходники-GitHub-cccccc?style=flat-square)](https://github.com/DzDariya/newyear-guide)
 [![Stack](https://img.shields.io/badge/Стек-HTML--CSS--JS-b8a4e0?style=flat-square)](https://github.com/DzDariya/newyear-guide)
 
+## 📸 Как выглядит
+
+<a href="https://dzdariya.github.io/newyear-guide/"><img src="assets/preview.png" alt="Новогодний гайд — интерактивный гид по новогоднему уюту" width="100%"></a>
+
 ## ✨ Возможности
 - Длинные текстовые секции шагов и компактный чек-лист рядом — читать и выполнять
 - Чекбоксы с прогресс-баром и счётчиком процентов
